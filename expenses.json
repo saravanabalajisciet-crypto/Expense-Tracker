@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 200.0,
+        "category": "lunch",
+        "date": "20.04.05",
+        "note": "Not Any more"
+    },
+    {
+        "amount": 2000.0,
+        "category": "snack",
+        "date": "2025-02-25",
+        "note": "not more!"
+    }
+]
